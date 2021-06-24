@@ -8,10 +8,13 @@ For most purposes, the most convenient way to access the SCC is through the [OnD
 * `Login Nodes`: Terminal sessions into login nodes
 * `Interactive Apps`: Run apps like Spyder, R Studio, and Jupyter on the SCC with direct access to files on the SCC
 
+You can learn more about OnDemand at BU from [TechWeb](http://www.bu.edu/tech/support/research/system-usage/scc-ondemand/)
+
 # Local Access
 You can also access the SCC by ssh-ing. Open a ssh-able terminal session with Terminal on Mac or Windows Powershell on Windows and enter `ssh <BU username>@scc1.bu.edu` and then enter your password.
 
 # Anaconda setup (for Python users)
 TO DO:
+* SCC docs: https://www.bu.edu/tech/support/research/software-and-programming/common-languages/python/anaconda/
 * Add module load to .bashrc
 * How to set conda path so installs don't go to home directory
