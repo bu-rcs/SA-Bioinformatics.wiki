@@ -13,10 +13,13 @@ You can learn more about OnDemand at BU from [TechWeb](http://www.bu.edu/tech/su
 # Local Access
 You can also access the SCC by ssh-ing. Open a ssh-able terminal session with Terminal on Mac or Windows Powershell on Windows and enter `ssh <BU username>@scc1.bu.edu` and then enter your password.
 
+TO DO:
+* Graphics forwarding
+
 # Anaconda setup (for Python users)
 TO DO:
 * SCC docs: https://www.bu.edu/tech/support/research/software-and-programming/common-languages/python/anaconda/
 * Add module load to .bashrc
-* How to set conda path so installs don't go to home directory
+* How to set conda path so installs don't go to home directory (https://www.bu.edu/tech/support/research/software-and-programming/common-languages/python/anaconda/#config)
 
 # Batch jobs
