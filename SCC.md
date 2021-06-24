@@ -18,3 +18,5 @@ TO DO:
 * SCC docs: https://www.bu.edu/tech/support/research/software-and-programming/common-languages/python/anaconda/
 * Add module load to .bashrc
 * How to set conda path so installs don't go to home directory
+
+# Batch jobs
