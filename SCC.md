@@ -12,4 +12,6 @@ For most purposes, the most convenient way to access the SCC is through the [OnD
 You can also access the SCC by ssh-ing. Open a ssh-able terminal session with Terminal on Mac or Windows Powershell on Windows and enter `ssh <BU username>@scc1.bu.edu` and then enter your password.
 
 # Anaconda setup (for Python users)
-
+TO DO:
+* Add module load to .bashrc
+* How to set conda path so installs don't go to home directory
